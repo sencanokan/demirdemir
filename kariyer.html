@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demir Demir Hukuk Bürosu Kariyer Fırsatları">
+    <title>Kariyer | Demir Demir Hukuk Bürosu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">DD</div>
+            <div class="preloader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Demir<span class="gold">Demir</span></span>
+                <span class="logo-subtitle">Hukuk Bürosu</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hizmetlerimiz.html">Hizmetlerimiz</a></li>
+                <li><a href="ekibimiz.html">Ekibimiz</a></li>
+                <li><a href="kariyer.html" class="active">Kariyer</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <span class="section-badge animate-fade-up">Kariyer</span>
+            <h1 class="animate-fade-up delay-1">Ekibimize <span class="gold">Katılın</span></h1>
+            <p class="animate-fade-up delay-2">Hukuk alanında kariyerinizi bizimle şekillendirin</p>
+        </div>
+    </header>
+
+    <!-- Career Section -->
+    <section class="section">
+        <div class="container">
+            <div class="career-intro animate-on-scroll">
+                <p>Demir Demir Hukuk Bürosu, 1987'den bu yana Türkiye'nin önde gelen hukuk bürolarından biri olarak faaliyet göstermektedir. Dinamik, öğrenmeye açık ve hukuka tutkuyla bağlı profesyonelleri ekibimize katmaktan mutluluk duyarız.</p>
+            </div>
+
+            <!-- Benefits -->
+            <div class="career-benefits">
+                <div class="benefit-card animate-on-scroll">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                    <h3>Sürekli Eğitim</h3>
+                    <p>Hukuki gelişmeleri takip etmeniz için düzenli eğitim programları ve seminerler düzenliyoruz.</p>
+                </div>
+                <div class="benefit-card animate-on-scroll">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <h3>Mentorluk</h3>
+                    <p>Deneyimli avukatlarımızdan bire bir mentorluk desteği alarak profesyonel gelişiminizi hızlandırın.</p>
+                </div>
+                <div class="benefit-card animate-on-scroll">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <line x1="12" y1="1" x2="12" y2="23"/>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                    <h3>Rekabetçi Ücret</h3>
+                    <p>Sektör standartlarının üzerinde maaş ve performansa dayalı prim sistemi sunuyoruz.</p>
+                </div>
+            </div>
+
+            <!-- Application Form -->
+            <div class="career-form-section animate-on-scroll">
+                <h2>Başvuru <span class="gold">Formu</span></h2>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="career-name">Adınız Soyadınız *</label>
+                            <input type="text" id="career-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="career-email">E-posta Adresiniz *</label>
+                            <input type="email" id="career-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="career-phone">Telefon Numaranız *</label>
+                            <input type="tel" id="career-phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="career-position">Başvurulan Pozisyon *</label>
+                            <select id="career-position" name="position" required>
+                                <option value="">Seçiniz...</option>
+                                <option value="avukat">Avukat</option>
+                                <option value="stajyer">Stajyer Avukat</option>
+                                <option value="paralegal">Hukuk Asistanı</option>
+                                <option value="sekreter">Sekreter</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="career-experience">Deneyim Süresi</label>
+                            <select id="career-experience" name="experience">
+                                <option value="">Seçiniz...</option>
+                                <option value="0-1">0-1 Yıl</option>
+                                <option value="1-3">1-3 Yıl</option>
+                                <option value="3-5">3-5 Yıl</option>
+                                <option value="5+">5+ Yıl</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="career-education">Eğitim Bilgisi *</label>
+                            <textarea id="career-education" name="education" rows="3" required placeholder="Üniversite, bölüm, mezuniyet yılı..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="career-message">Kendinizi Tanıtın</label>
+                            <textarea id="career-message" name="message" rows="5" placeholder="Kariyer hedefleriniz, ilgi alanlarınız ve neden Demir Demir Hukuk Bürosu'nda çalışmak istediğinizi belirtiniz..."></textarea>
+                        </div>
+                        <p style="font-size: 13px; color: var(--color-light-gray); margin-bottom: 20px;">
+                            * CV'nizi info@demirdemirhukuk.com adresine e-posta ile göndermenizi rica ederiz.
+                        </p>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            <span>Başvuru Gönder</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-background">
+            <div class="cta-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="animate-on-scroll">Sorularınız mı Var?</h2>
+                <p class="animate-on-scroll">Kariyer fırsatları hakkında daha fazla bilgi almak için bize ulaşın.</p>
+                <div class="cta-buttons animate-on-scroll">
+                    <a href="mailto:info@demirdemirhukuk.com" class="btn btn-primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <span>E-posta Gönderin</span>
+                    </a>
+                    <a href="iletisim.html" class="btn btn-secondary-light">İletişime Geçin</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-text">Demir<span class="gold">Demir</span></span>
+                        <span class="logo-subtitle">Hukuk Bürosu</span>
+                    </a>
+                    <p>1987'den beri güven ve tutarlılık ilkeleriyle hukuki danışmanlık hizmeti sunuyoruz.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Hızlı Erişim</h4>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="hizmetlerimiz.html">Hizmetlerimiz</a></li>
+                        <li><a href="ekibimiz.html">Ekibimiz</a></li>
+                        <li><a href="kariyer.html">Kariyer</a></li>
+                        <li><a href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Hizmetlerimiz</h4>
+                    <ul>
+                        <li><a href="hizmetlerimiz.html#ceza">Ceza Hukuku</a></li>
+                        <li><a href="hizmetlerimiz.html#ticaret">Ticaret Hukuku</a></li>
+                        <li><a href="hizmetlerimiz.html#aile">Aile Hukuku</a></li>
+                        <li><a href="hizmetlerimiz.html#sozlesme">Sözleşme Hukuku</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>İletişim</h4>
+                    <ul>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Harbiye Mah. Maçka Cad. No:11 D:3<br>Maçka, Beşiktaş 34367 İstanbul</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <a href="tel:+902123438080">+90 (212) 343 80 80</a>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <a href="mailto:info@demirdemirhukuk.com">info@demirdemirhukuk.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Demir Demir Hukuk Bürosu. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
